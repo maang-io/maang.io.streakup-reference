@@ -1,0 +1,23 @@
+name: CI
+
+# The reference must actually run, or it lies to students. This builds the app and
+# runs the smoke tests on every push/PR so the code never drifts from the lessons.
+on:
+  push:
+  pull_request:
+
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: api
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install (pinned runtime + test tools)
+        run: pip install -r requirements.txt pytest httpx
+      - name: Smoke tests
+        run: pytest -q
