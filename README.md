@@ -1,7 +1,7 @@
 # StreakUp — reference build
 
 The **reference implementation of StreakUp**, the habit-tracker app you build in the
-**maang.io AI App Builder** course. As you move through the course, this repo grows
+**maang.io AI-Native Builder** course. As you move through the course, this repo grows
 the same way your app does — one lesson at a time.
 
 Every lesson's end state is a **git tag**, so you can jump to exactly where your app
@@ -60,6 +60,6 @@ CI builds the app and runs smoke tests on every push, so the code here always ru
 
 ---
 
-*Reference material for the maang.io AI App Builder course. © maang.io — all rights
+*Reference material for the maang.io AI-Native Builder course. © maang.io — all rights
 reserved. Course students may use this code to learn and to build their own StreakUp;
 please don't redistribute it as your own.*
